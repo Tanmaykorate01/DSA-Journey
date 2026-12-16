@@ -6,8 +6,9 @@ class Solution {
         for(int i = 1;i<s.length();i+=2)
         { 
             int digit  = arr[i] - '0';
+            int cu = arr[i-1] + digit;
 
-            arr[i] = (char)(arr[i - 1] + digit);
+            arr[i] = (char) cu;
 
         }
 
