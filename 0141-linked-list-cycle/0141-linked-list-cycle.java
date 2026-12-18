@@ -13,27 +13,25 @@ public class Solution
 {
     public boolean hasCycle(ListNode head)
      {
-        ListNode slow = head;
-        ListNode fast = head;
+       HashSet<ListNode> set = new HashSet();
 
-        while(fast != null)
+
+
+       ListNode temp = head;
+
+       while(temp!=null)
+       {
+        if(!set.contains(temp))
         {
-            fast  = fast.next;
-            if(fast!=null)
-            {
-                fast = fast.next;
-                slow =  slow.next;
-            }
-            
-             if(fast == slow)
-                {
-                    return true;
-                }
- 
+             set.add(temp);
+            temp = temp.next;
         }
+        else
+        {
+           return true;
 
-       
-
+        }
+       }
         return false;
 
     }
