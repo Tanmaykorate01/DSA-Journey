@@ -29,6 +29,7 @@ class Solution {
         temp.next= head;
 
          k =  k % len;
+         
         temp = head;
 
         for(int i =1;i<=len - k -1;i++)
