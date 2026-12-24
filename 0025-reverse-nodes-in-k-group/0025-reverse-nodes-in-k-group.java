@@ -8,12 +8,10 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-class Solution 
-{
-    public ListNode reverseKGroup(ListNode head, int k)
-     {
+class Solution {
+    public ListNode reverseKGroup(ListNode head, int k) 
+    {
         ListNode temp = head;
-
         int  n = 0;
 
         while(temp!=null)
@@ -22,31 +20,27 @@ class Solution
             temp = temp.next;
         }
 
-
-
-        if( n < k)
+        if(n<k)
         {
             return head;
         }
 
+        ListNode prev =  null;
+        ListNode curr = head;
 
-        ListNode prev = null;
-        ListNode curr  = head;
-
-
-        for(int  i=1;i<=k;i++)
+        for(int i =0;i<k;i++)
         {
-            ListNode forward = curr.next;
+            ListNode forward   = curr.next;
             curr.next = prev ;
-            prev = curr ;
-            curr=forward;
+            prev = curr;
+            curr = forward;
         }
 
-             ListNode reverseans  = reverseKGroup( curr ,k);
-             head.next = reverseans;
 
-             return prev;
+        ListNode reverse = reverseKGroup(curr,  k) ;
+        head.next = reverse;
 
-
+        return  prev;
+        
     }
 }
