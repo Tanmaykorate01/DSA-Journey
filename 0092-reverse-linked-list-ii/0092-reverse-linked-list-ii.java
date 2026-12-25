@@ -24,7 +24,7 @@ class Solution
 
         ListNode temp = dummy;
         int pos = 1;
-        while(pos <=left-1)
+        while(pos <left)
         {
             temp = temp.next;
             pos++;
