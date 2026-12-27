@@ -18,9 +18,8 @@ class Solution
         {
             tempa = tempa.next;
         }
-   
-
-        ListNode tempb = list1;
+    
+ ListNode tempb = list1;
 
         for(int i =0;i<b;i++)
         {
