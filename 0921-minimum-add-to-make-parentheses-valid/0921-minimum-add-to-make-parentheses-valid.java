@@ -1,30 +1,28 @@
 class Solution {
     public int minAddToMakeValid(String s) 
     {
+        Stack<Character> st = new Stack();
         int count = 0;
-        int open = 0;
-
-        for(int i = 0;i<s.length();i++)
-        {
-            char ch = s.charAt(i);
-
-
-            if(ch  == '(')
+    
+    for(char ch : s.toCharArray())
+    {
+            if(ch == '(')
             {
-                open++;
+                st.push(ch);
             }
-            else if( ch == ')')
+            else
             {
-                if(open == 0)
+                if(st.isEmpty())
                 {
                     count++;
                 }
-                else 
-                open--;
+                else
+                {
+                    st.pop();
+                }
             }
-        }
+    }  
 
-
-        return count + open;
+            return count+ st.size();
     }
 }
