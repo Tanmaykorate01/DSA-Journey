@@ -1,40 +1,39 @@
 class Solution {
-    public boolean isValid(String s) 
-    {
-        Stack<Character> stack = new Stack();
-        for(int i = 0;i<s.length();i++)
-        {
-            char ch = s.charAt(i);
+    public boolean isValid(String s)
+     {
+        Deque<Character> st = new ArrayDeque<>();
 
-            if(ch == '(' || ch =='[' || ch =='{')
+        for(char ch : s.toCharArray())
+        {
+            if(ch == '(' || ch == '{'|| ch =='[')
             {
-                    stack.push(ch);
+                st.push(ch);
             }
             else
             {
-                if(stack.isEmpty())
+                if(st.isEmpty())
                 {
-                    return false;
+                return false;
                 }
 
-
-                char top = stack.pop();
-                if(ch == ')' && top!='(')
+                if(ch == ')' && st.peek() !='(')
                 {
-                    return false;
+                        return false;
                 }
-                 if(ch == ']' && top!='[')
+                if(ch == '}' && st.peek() !='{')
                 {
-                    return false;
+                        return false;
                 }
-                 if(ch == '}' && top!='{')
+                if(ch == ']' && st.peek() !='[')
                 {
-                    return false;
+                        return false;
+                }
+                else
+                {
+                    st.pop();
                 }
             }
         }
-
-
-        return stack.isEmpty();
+        return st.isEmpty();
     }
 }
