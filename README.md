@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
+| [0394-decode-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0451-sort-characters-by-frequency) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0678-valid-parenthesis-string) |
