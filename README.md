@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0151-reverse-words-in-a-string) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0010-regular-expression-matching) |
+| [0032-longest-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0070-climbing-stairs) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0496-next-greater-element-i) |
@@ -667,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Geometry
