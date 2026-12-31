@@ -1,22 +1,22 @@
 class Solution {
-    public String simplifyPath(String path)
-     {
-
-        Deque<String> st = new ArrayDeque();
+    public String simplifyPath(String path) 
+    {
         String parts[] = path.split("/");
+        Deque<String> st= new ArrayDeque();
 
-        for(String part  : parts)
-        {
+        for(String part :parts){
             if(part.equals("..") && !st.isEmpty())
             {
                 st.pop();
-
             }
 
-            if(!part.equals(".")&& !part.equals("") && !part.equals(".."))
-            st.push(part);
+            if(!part.equals("") && !part.equals("..") && !part.equals("."))
+            {
+                st.push(part);
+            }
+
         }
-        
+
         if(st.isEmpty())
         {
             return "/";
@@ -27,8 +27,8 @@ class Solution {
         {
             ans.append("/");
             ans.append(st.removeLast());
-            
         }
+        
         return ans.toString();
     }
 }
