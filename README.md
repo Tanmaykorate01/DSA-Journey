@@ -608,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/1441-build-an-array-with-stack-operations) |
@@ -688,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Algorithm X
 |  |
@@ -697,4 +699,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
