@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0451-sort-characters-by-frequency) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0678-valid-parenthesis-string) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0678-valid-parenthesis-string) |
@@ -690,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Tanmaykorate01/DSA-Journey/tree/master/0739-daily-temperatures) |
